@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>King Ragnar Quizz</title>
+<meta name="claude:search" content="Quiz sur la série Vikings en 4 niveaux (Débutant, Amateur, Professionnel, Expert), 10 questions à choix multiples par niveau. Score et titre à la fin, une astuce gratuite par niveau, puis code ou partage pour les autres. Design sombre avec un loup noir aux yeux ambre en fond. Aussi appelé jeu de culture générale sur la série.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#030505;--ink:#f1f4ef;--muted:#b9c8c0;--gold:#f3c46b;--amber:#e8902e;--ok:#62d394;--bad:#ff8272;--panel:rgba(0,0,0,.55);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{height:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:url(data:image/jpeg;base64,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) center top/cover no-repeat}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.3) 45%,rgba(0,0,0,.5))}
+main{max-width:480px;margin:0 auto;padding:26px 16px 44px}
+.card{position:relative;border-radius:28px;padding:28px 18px 22px;background:transparent;box-shadow:0 0 22px rgba(232,144,46,.4),inset 0 0 26px rgba(232,144,46,.1)}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2.5px;background:linear-gradient(120deg,#e8902e,#f3c46b,#fff0c8,#e8902e,#f3c46b);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+h1{margin:0;text-align:center;font-family:Cinzel,"Trajan Pro",Georgia,serif;font-weight:800;text-transform:uppercase;line-height:1.1;color:var(--gold);text-shadow:0 2px 14px #000,0 0 22px rgba(232,144,46,.55)}
+h1 .a{display:block;font-size:2.1rem;letter-spacing:.05em}
+h1 .b{display:block;font-size:1.25rem;letter-spacing:.5em;margin-top:6px;color:var(--ink)}
+.sub{text-align:center;color:var(--muted);margin:14px 0 20px;text-shadow:0 1px 8px #000}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:.9rem;text-shadow:0 1px 6px #000;margin:0 4px 8px}
+.bar{height:6px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--amber),var(--gold))}
+.q{font-size:1.2rem;font-weight:600;line-height:1.35;margin:0 2px 16px;text-shadow:0 2px 10px #000}
+.opts{display:grid;gap:10px}
+.opt,.btn{font:inherit;font-weight:600;color:var(--ink);text-align:left;background:var(--panel);border:1.5px solid rgba(243,196,107,.45);border-radius:16px;padding:14px 16px;min-height:52px;cursor:pointer;width:100%}
+.opt:active,.btn:active{opacity:.8}
+.opt.ok{border-color:var(--ok);background:rgba(40,120,80,.55)}
+.opt.bad{border-color:var(--bad);background:rgba(140,40,30,.55)}
+.opt:disabled{cursor:default}
+.btn{text-align:center;letter-spacing:.04em}
+.btn.go{background:linear-gradient(100deg,#e8902e,#f3c46b);color:#1a0f00;border:0;margin-top:16px;font-weight:700}
+.btn.hintb{margin-top:14px;font-size:.92rem;min-height:46px;padding:11px;background:rgba(0,0,0,.4)}
+input{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:rgba(0,0,0,.6);border:1px solid rgba(243,196,107,.5);border-radius:14px;padding:13px 15px;outline:none}
+input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(243,196,107,.22)}
+.note{margin:12px 2px 0;padding:12px 14px;border-radius:14px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.14);font-size:.95rem}
+.note b{color:var(--gold)}
+.err{color:var(--bad);font-size:.9rem;margin:8px 2px 0;min-height:1.2em}
+.score{text-align:center;font-family:Cinzel,Georgia,serif;font-weight:800;font-size:3.2rem;color:var(--gold);text-shadow:0 2px 14px #000;margin:4px 0 0}
+.rank{text-align:center;font-size:1.25rem;font-weight:600;margin:4px 0 6px;text-shadow:0 2px 10px #000}
+.hide{display:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lock{color:var(--muted);font-size:.82rem;text-align:center;margin:16px 0 0;text-shadow:0 1px 6px #000}
+.lvl{display:flex;flex-direction:column;gap:2px}
+.lvl small{color:var(--muted);font-weight:400;font-size:.85rem}
+.lvl:disabled{opacity:.5;cursor:default}
+a.btn{display:block;text-decoration:none}
+.btn.alt{background:rgba(0,0,0,.45);margin-top:12px}
+.btn.share{background:rgba(30,150,90,.5);margin-top:8px}
+.pass{text-align:center;margin:0 0 6px;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<div class="card">
+<h1><span class="a">King Ragnar</span><span class="b">Quizz</span></h1>
+
+<section id="start">
+<p class="sub">4 niveaux, de Débutant à Expert. Chaque niveau compte 10 questions. Es-tu digne du trône de Kattegat ?</p>
+<button class="btn go" id="begin" type="button">COMMENCER</button>
+<p class="lock">💡 1 astuce gratuite par niveau. Les autres se débloquent avec un code ou en partageant ma chaîne.</p>
+</section>
+
+<section id="levels" class="hide">
+<p class="sub">Choisis ton niveau</p>
+<div class="opts" id="lvls"></div>
+<p class="lock">Réussis un niveau avec au moins 7 / 10 pour débloquer le suivant.</p>
+</section>
+
+<section id="play" class="hide">
+<div class="meta"><span id="cnt"></span><span id="sc"></span></div>
+<div class="bar"><i id="prog"></i></div>
+<p class="q" id="q" aria-live="polite"></p>
+<div class="opts" id="opts"></div>
+<div id="fb" class="note hide" aria-live="polite"></div>
+<button class="btn hintb" id="hbtn" type="button">💡 Astuce</button>
+<div id="hbox" class="hide">
+<div id="pwrow" class="note hide">
+<div id="ptxt" style="margin-bottom:10px">Ton astuce gratuite de ce niveau est utilisée. Débloque les astuces avec le code ou en partageant ma chaîne WhatsApp.</div>
+<label for="pw" style="display:block;margin-bottom:6px">Code</label>
+<input id="pw" type="password" autocomplete="off" autocapitalize="none">
+<div class="err" id="perr" role="alert"></div>
+<button class="btn" id="pgo" type="button" style="margin-top:6px">VALIDER LE CODE</button>
+<button class="btn share" id="shr" type="button">PARTAGER MA CHAÎNE</button>
+</div>
+<div id="htxt" class="note hide"></div>
+</div>
+<button class="btn go hide" id="next" type="button">SUIVANTE</button>
+</section>
+
+<section id="end" class="hide">
+<div class="score" id="fs"></div>
+<div class="rank" id="rk"></div>
+<p class="pass" id="ps"></p>
+<p class="sub" id="rm" style="margin-top:6px"></p>
+<button class="btn go hide" id="nl" type="button"></button>
+<button class="btn alt" id="again" type="button">REJOUER CE NIVEAU</button>
+<button class="btn alt" id="menu" type="button">MENU DES NIVEAUX</button>
+<a class="btn alt" id="chan" href="https://whatsapp.com/channel/0029VbF6c2M1dAw2nyk3Fu1F" target="_blank" rel="noopener">REJOINDRE MA CHAÎNE WHATSAPP</a>
+</section>
+</div>
+</main>
+
+<script>
+var HASH = "ff1f42b6ee247faa0d9d46f08926ae6cfdac31d09a7c5f73c6a67b675beddd7a";
+var CHANNEL = "https://whatsapp.com/channel/0029VbF6c2M1dAw2nyk3Fu1F";
+var PASS = 7;
+var LV = [
+{n:"Débutant", d:"Les bases de la série", q:[
+ {q:"Quel personnage est le héros principal au début de la série ?", o:["Ragnar Lothbrok","Rollo","Floki","Björn"], a:0, h:"Il est fermier, rêve de découvrir de nouvelles terres à l’ouest et dit descendre du dieu Odin.", e:"Ragnar Lothbrok est le héros qui lance les raids vers l’ouest."},
+ {q:"Comment s’appelle la première épouse de Ragnar, guerrière au bouclier ?", o:["Lagertha","Aslaug","Siggy","Torvi"], a:0, h:"Son prénom commence par L, et elle devient plus tard comtesse puis reine.", e:"Lagertha est la shieldmaiden, mère de Björn."},
+ {q:"Qui construit les bateaux des Vikings ?", o:["Floki","Rollo","Athelstan","Ecbert"], a:0, h:"Il est un peu fou, très croyant, et c’est le meilleur charpentier de la bande.", e:"Floki est le constructeur naval et ami fidèle de Ragnar."},
+ {q:"Comment s’appelle le frère de Ragnar ?", o:["Rollo","Harald","Ubbe","Bjorn"], a:0, h:"Un jour, les deux frères se retrouvent dans des camps opposés. Il finira à la tête d’un duché.", e:"Rollo devient plus tard duc de Normandie dans la série."},
+ {q:"Quel surnom porte Björn, fils de Ragnar et Lagertha ?", o:["Côte-de-Fer","Sans-os","Le Fendeur","Œil-de-Loup"], a:0, h:"Son surnom fait penser à un métal très solide.", e:"Björn Côte-de-Fer (Ironside) est un grand explorateur."},
+ {q:"Quel fils de Ragnar est surnommé « Sans-os » ?", o:["Ivar","Ubbe","Hvitserk","Sigurd"], a:0, h:"Il est le fils d’Aslaug, très intelligent et cruel, et il marche avec difficulté.", e:"Ivar Sans-os est un stratège redouté."},
+ {q:"Quel pays est visé par le premier grand raid vers l’ouest, à Lindisfarne ?", o:["L’Angleterre","La France","L’Irlande","L’Islande"], a:0, h:"Lindisfarne est une île monastique, située au nord-est du pays des Angles.", e:"Le raid de Lindisfarne vise la Northumbrie, en Angleterre."},
+ {q:"Quel moine chrétien devient l’ami de Ragnar après le raid ?", o:["Athelstan","Ecbert","Aelle","Alfred"], a:0, h:"Il est moine anglo-saxon, devient esclave puis ami de Ragnar. Son prénom commence par A.", e:"Athelstan est capturé et change la vie de Ragnar."},
+ {q:"Comment s’appelle la ville où vit Ragnar au début de la série ?", o:["Kattegat","Uppsala","Hedeby","Winchester"], a:0, h:"Elle est située en Scandinavie, au bord de l’eau, et son nom commence par K.", e:"Kattegat est la ville de Ragnar et de son trône."},
+ {q:"Quel roi de Wessex devient allié, puis ennemi de Ragnar ?", o:["Ecbert","Aelle","Charles le Chauve","Harald"], a:0, h:"Son royaume est dans le sud-ouest de l’Angleterre, et son prénom commence par E.", e:"Le roi Ecbert règne sur le Wessex."}
+]},
+{n:"Amateur", d:"Acteurs et personnages", q:[
+ {q:"Quel acteur joue Ragnar Lothbrok ?", o:["Travis Fimmel","Alexander Ludwig","Clive Standen","Gustaf Skarsgård"], a:0, h:"Cet acteur est australien et a d’abord été mannequin.", e:"Travis Fimmel est l’acteur de Ragnar."},
+ {q:"Quelle actrice joue Lagertha ?", o:["Katheryn Winnick","Alyssa Sutherland","Jessalyn Gilsig","Georgia Hirst"], a:0, h:"Elle est canadienne et pratique les arts martiaux.", e:"Katheryn Winnick joue Lagertha."},
+ {q:"Comment s’appelle la deuxième épouse de Ragnar, mère d’Ivar ?", o:["Aslaug","Siggy","Kwenthrith","Torvi"], a:0, h:"Dans la série, elle est la fille de Sigurd et de la guerrière Brynhild.", e:"Aslaug est la mère d’Ubbe, Hvitserk, Sigurd et Ivar."},
+ {q:"Qui dirige Kattegat au début de la série, avant Ragnar ?", o:["Earl Haraldson","Jarl Borg","Le roi Horik","Earl Ingstad"], a:0, h:"Il possède beaucoup de terres et se méfie de l’ambition de Ragnar.", e:"Earl Haraldson règne sur Kattegat dans la saison 1."},
+ {q:"Comment s’appelle la femme de Floki ?", o:["Helga","Torvi","Gyda","Thyri"], a:0, h:"Elle est douce et pieuse, et son prénom commence par H.", e:"Helga est l’épouse de Floki."},
+ {q:"Comment s’appelle le fils d’Ecbert, père du futur roi Alfred ?", o:["Aethelwulf","Aelle","Burgred","Harald"], a:0, h:"Son prénom commence par A et il est marié à Judith.", e:"Aethelwulf est le fils d’Ecbert."},
+ {q:"De quel dieu Ragnar dit-il descendre ?", o:["Odin","Thor","Freyr","Loki"], a:0, h:"C’est le père de tous les dieux, et il n’a qu’un œil.", e:"Ragnar se dit descendant d’Odin."},
+ {q:"Quel roi norvégien est surnommé « Belle-Chevelure » ?", o:["Harald","Horik","Olaf","Eric"], a:0, h:"Il veut réunir toute la Norvège sous sa couronne.", e:"Harald Belle-Chevelure veut unifier la Norvège."},
+ {q:"Rollo devient duc de quelle région ?", o:["La Normandie","La Bretagne","L’Aquitaine","La Bourgogne"], a:0, h:"C’est une région du nord-ouest de la France, dont le nom rappelle les « hommes du Nord ».", e:"Rollo reçoit la Normandie de la part du roi des Francs."},
+ {q:"Comment s’appelle la fille de Ragnar et de Lagertha ?", o:["Gyda","Torvi","Helga","Thyri"], a:0, h:"C’est la petite sœur de Björn.", e:"Gyda meurt de maladie dans la saison 1."}
+]},
+{n:"Professionnel", d:"Intrigues et détails", q:[
+ {q:"Quel acteur joue Floki ?", o:["Gustaf Skarsgård","Alexander Skarsgård","Stellan Skarsgård","Bill Skarsgård"], a:0, h:"Il fait partie d’une famille d’acteurs suédois très connue.", e:"Gustaf Skarsgård joue Floki."},
+ {q:"Quel personnage tue Athelstan ?", o:["Floki","Ragnar","Rollo","Aelle"], a:0, h:"Il pense que le moine a trahi les dieux.", e:"Floki tue Athelstan, à la fin de la saison 3."},
+ {q:"Comment s’appelle le fils de Ragnar et de la reine Kwenthrith ?", o:["Magnus","Ubbe","Sigurd","Hvitserk"], a:0, h:"Son prénom commence par M.", e:"Magnus est le fils de Ragnar et de Kwenthrith."},
+ {q:"Comment Ragnar meurt-il ?", o:["Dans une fosse à serpents","Noyé en mer","Pendu","Brûlé vif"], a:0, h:"C’est une mort cruelle voulue par un roi anglo-saxon, son ennemi.", e:"Ragnar meurt dans une fosse à serpents."},
+ {q:"Quel roi de Northumbrie fait exécuter Ragnar ?", o:["Aelle","Ecbert","Burgred","Horik"], a:0, h:"Il sera plus tard puni par les fils de Ragnar.", e:"Le roi Aelle fait exécuter Ragnar."},
+ {q:"Quel acteur joue Ivar Sans-os ?", o:["Alex Høgh Andersen","Alexander Ludwig","Marco Ilsø","Jordan Patrick Smith"], a:0, h:"Il est danois et apparaît dès la saison 4.", e:"Alex Høgh Andersen incarne Ivar."},
+ {q:"Dans quelle saison Ragnar meurt-il ?", o:["Saison 4","Saison 2","Saison 3","Saison 5"], a:0, h:"Il meurt avant que ses fils soient adultes sur le devant de la scène.", e:"Ragnar meurt dans la saison 4."},
+ {q:"Comment s’appelle le royaume dirigé par le roi Aelle ?", o:["La Northumbrie","Le Wessex","La Mercie","L’Estanglie"], a:0, h:"Il se trouve au nord de l’Angleterre, là où est Lindisfarne.", e:"Aelle règne sur la Northumbrie."},
+ {q:"Comment s’appelle l’épouse de Rollo, fille de l’empereur des Francs ?", o:["Gisla","Porunn","Judith","Emma"], a:0, h:"Ce mariage scelle une alliance entre Rollo et les Francs.", e:"Gisla épouse Rollo."},
+ {q:"Quel jarl se retourne contre Ragnar après une histoire de terres ?", o:["Jarl Borg","Earl Haraldson","Le roi Horik","Ecbert"], a:0, h:"Il demande l’aide de Ragnar pour ses terres, puis se sent trahi.", e:"Jarl Borg devient un ennemi de Ragnar."}
+]},
+{n:"Expert", d:"Presque impossible 🤯", q:[
+ {q:"Combien d’épisodes compte la série au total ?", o:["89","79","91","99"], a:0, h:"Le nombre est proche de 90.", e:"La série compte 89 épisodes en 6 saisons."},
+ {q:"Combien d’épisodes compte la saison 4 ?", o:["20","10","15","24"], a:0, h:"Elle est divisée en deux parties de même taille.", e:"La saison 4 compte 20 épisodes."},
+ {q:"Qui est le créateur de la série ?", o:["Michael Hirst","Steven Knight","David Benioff","Jonathan Nolan"], a:0, h:"Il a aussi créé la série « Les Tudors ».", e:"Michael Hirst est le créateur et scénariste de Vikings."},
+ {q:"Vikings: Valhalla se passe environ combien d’années après la série d’origine ?", o:["100 ans","50 ans","200 ans","300 ans"], a:0, h:"La réponse est un chiffre rond, et ce n’est ni le plus petit ni le plus grand.", e:"Valhalla se passe environ 100 ans plus tard."},
+ {q:"De quelle nationalité est l’acteur Travis Fimmel ?", o:["Australienne","Irlandaise","Canadienne","Norvégienne"], a:0, h:"Il est né à l’autre bout du monde par rapport à la Scandinavie.", e:"Travis Fimmel est australien."},
+ {q:"Dans quel pays la série a-t-elle surtout été tournée ?", o:["L’Irlande","La Norvège","L’Islande","L’Écosse"], a:0, h:"C’est une île verte à l’ouest de l’Angleterre.", e:"Le tournage a surtout eu lieu en Irlande, dans le comté de Wicklow."},
+ {q:"Quel acteur irlandais célèbre joue Earl Haraldson ?", o:["Gabriel Byrne","Liam Neeson","Colin Farrell","Brendan Gleeson"], a:0, h:"Il a joué dans « Usual Suspects ».", e:"Gabriel Byrne joue Earl Haraldson."},
+ {q:"Quel acteur joue le moine Athelstan ?", o:["George Blagden","Linus Roache","Alexander Ludwig","Clive Standen"], a:0, h:"Il est anglais et a aussi joué dans « Les Misérables » (2012).", e:"George Blagden joue Athelstan."},
+ {q:"Quel acteur joue le roi Harald Belle-Chevelure ?", o:["Peter Franzén","Kevin Durand","Ray Stevenson","Clive Standen"], a:0, h:"Il est finlandais.", e:"Peter Franzén joue Harald."},
+ {q:"Quel acteur joue Harbard, le mystérieux étranger ?", o:["Kevin Durand","Peter Franzén","Ray Stevenson","Linus Roache"], a:0, h:"Il est canadien et a aussi joué dans la série « Lost ».", e:"Kevin Durand joue Harbard."}
+]}
+];
+var RANKS = [
+ {m:3, t:"Simple paysan de Kattegat", d:"Il te reste du chemin avant le trône. Rejoue pour t’améliorer !"},
+ {m:6, t:"Guerrier viking", d:"Tu connais bien la série, mais pas encore tous ses secrets."},
+ {m:8, t:"Jarl respecté", d:"Presque parfait. Les dieux sont fiers de toi."},
+ {m:10, t:"Roi viking 👑", d:"Tu connais la série sur le bout des doigts. Le trône est à toi !"}
+];
+var $ = function(id){ return document.getElementById(id); };
+var lv = 0, i = 0, score = 0, answered = false, hintsOpen = false, freeUsed = [false,false,false,false];
+var prog = {unlocked:1, best:[0,0,0,0]};
+try { var sv = JSON.parse(localStorage.getItem("krq")); if (sv && typeof sv.unlocked === "number" && Array.isArray(sv.best)) prog = sv; } catch(e) {}
+function save(){ try { localStorage.setItem("krq", JSON.stringify(prog)); } catch(e) {} }
+
+function screen(id){ ["start","levels","play","end"].forEach(function(s){ $(s).classList.toggle("hide", s !== id); }); window.scrollTo(0,0); }
+function show(id, on){ $(id).classList.toggle("hide", !on); }
+function shuffle(a){ var r = a.slice(), j, t; for (var k = r.length - 1; k > 0; k--){ j = Math.floor(Math.random()*(k+1)); t = r[k]; r[k] = r[j]; r[j] = t; } return r; }
+function sha(t){ return crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)).then(function(b){ return Array.from(new Uint8Array(b)).map(function(x){ return x.toString(16).padStart(2,"0"); }).join(""); }); }
+
+function renderLevels(){
+  var box = $("lvls"); box.innerHTML = "";
+  LV.forEach(function(L, k){
+    var locked = k >= prog.unlocked;
+    var b = document.createElement("button"); b.type = "button"; b.className = "opt lvl"; b.disabled = locked;
+    var t = document.createElement("span"); t.textContent = (locked ? "🔒 " : "") + "Niveau " + (k+1) + " · " + L.n;
+    var s = document.createElement("small");
+    s.textContent = locked ? "Réussis le niveau précédent (7 / 10 minimum)" : L.d + (prog.best[k] ? " · Meilleur score : " + prog.best[k] + " / 10" : "");
+    b.appendChild(t); b.appendChild(s);
+    if (!locked) b.addEventListener("click", function(){ startLevel(k); });
+    box.appendChild(b);
+  });
+}
+function startLevel(k){ lv = k; i = 0; score = 0; screen("play"); render(); }
+function hintLabel(){ $("hbtn").textContent = (hintsOpen || !freeUsed[lv]) ? (hintsOpen ? "💡 Astuce" : "💡 Astuce gratuite (1)") : "💡 Astuce 🔒"; }
+
+function render(){
+  var item = LV[lv].q[i], n = LV[lv].q.length; answered = false;
+  $("cnt").textContent = LV[lv].n + " · Question " + (i+1) + " / " + n;
+  $("sc").textContent = "Score : " + score;
+  $("prog").style.width = (i / n * 100) + "%";
+  $("q").textContent = item.q;
+  var box = $("opts"); box.innerHTML = "";
+  shuffle(item.o.map(function(t){ return {t:t, c: t === item.o[item.a]}; })).forEach(function(op){
+    var b = document.createElement("button"); b.type = "button"; b.className = "opt"; b.textContent = op.t;
+    b.addEventListener("click", function(){ pick(b, op.c); });
+    box.appendChild(b);
+  });
+  show("fb", false); show("next", false); show("hbox", false); show("pwrow", false); show("htxt", false);
+  $("hbtn").classList.remove("hide"); $("perr").textContent = ""; $("pw").value = ""; hintLabel();
+}
+function pick(btn, correct){
+  if (answered) return; answered = true;
+  var item = LV[lv].q[i];
+  document.querySelectorAll(".opt").forEach(function(b){ b.disabled = true; if (b.textContent === item.o[item.a]) b.classList.add("ok"); });
+  if (correct) score++; else btn.classList.add("bad");
+  $("sc").textContent = "Score : " + score;
+  var fb = $("fb"); fb.innerHTML = ""; var s = document.createElement("b"); s.textContent = correct ? "Bonne réponse ! " : "Raté. ";
+  fb.appendChild(s); fb.appendChild(document.createTextNode(item.e)); show("fb", true);
+  $("hbtn").classList.add("hide"); show("hbox", false);
+  $("next").textContent = (i === LV[lv].q.length - 1) ? "VOIR MON SCORE" : "SUIVANTE"; show("next", true);
+}
+function showHint(){ $("htxt").textContent = "💡 " + LV[lv].q[i].h; show("pwrow", false); show("htxt", true); hintLabel(); }
+function unlockHints(){ hintsOpen = true; showHint(); }
+
+$("hbtn").addEventListener("click", function(){
+  show("hbox", true);
+  if (hintsOpen) { showHint(); }
+  else if (!freeUsed[lv]) { freeUsed[lv] = true; showHint(); }
+  else { show("htxt", false); show("pwrow", true); $("pw").focus(); }
+});
+function tryPw(){
+  $("perr").textContent = "";
+  sha($("pw").value.trim().toLowerCase()).then(function(h){
+    if (h === HASH) unlockHints(); else $("perr").textContent = "Code incorrect.";
+  }, function(){ $("perr").textContent = "Ouvre le lien en https pour utiliser le code."; });
+}
+$("pgo").addEventListener("click", tryPw);
+$("pw").addEventListener("keydown", function(e){ if (e.key === "Enter") tryPw(); });
+$("shr").addEventListener("click", function(){
+  $("perr").textContent = "";
+  var msg = "Rejoins ma chaîne WhatsApp 🐺";
+  if (navigator.share) {
+    navigator.share({title:"Ma chaîne WhatsApp", text:msg, url:CHANNEL}).then(unlockHints, function(){ $("perr").textContent = "Partage annulé."; });
+  } else {
+    window.open("https://wa.me/?text=" + encodeURIComponent(msg + " " + CHANNEL), "_blank");
+    unlockHints();
+  }
+});
+
+$("begin").addEventListener("click", function(){ renderLevels(); screen("levels"); });
+$("menu").addEventListener("click", function(){ renderLevels(); screen("levels"); });
+$("again").addEventListener("click", function(){ startLevel(lv); });
+$("nl").addEventListener("click", function(){ startLevel(lv + 1); });
+$("next").addEventListener("click", function(){
+  if (i < LV[lv].q.length - 1){ i++; render(); return; }
+  var total = LV[lv].q.length, ok = score >= PASS;
+  if (score > prog.best[lv]) prog.best[lv] = score;
+  if (ok && lv < LV.length - 1 && prog.unlocked < lv + 2) prog.unlocked = lv + 2;
+  save();
+  screen("end");
+  $("fs").textContent = score + " / " + total;
+  var r = RANKS.filter(function(x){ return score <= x.m; })[0] || RANKS[RANKS.length-1];
+  $("rk").textContent = r.t; $("rm").textContent = r.d;
+  $("ps").textContent = ok ? ("✅ Niveau " + LV[lv].n + " réussi !") : ("❌ Il faut " + PASS + " / " + total + " pour réussir ce niveau.");
+  if (ok && lv < LV.length - 1) { $("nl").textContent = "NIVEAU SUIVANT : " + LV[lv+1].n.toUpperCase(); show("nl", true); }
+  else { show("nl", false); if (ok) $("rm").textContent = "Tu as terminé les 4 niveaux. Tu es un vrai Roi viking 👑"; }
+});
+</script>
+</body>
+</html>
